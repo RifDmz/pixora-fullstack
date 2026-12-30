@@ -1,0 +1,40 @@
+@baseUrl = http://localhost/pixora/api
+@token = GANTI_TOKEN_LOGIN
+
+### Health
+GET {{baseUrl}}/health
+Accept: application/json
+
+### Login
+POST {{baseUrl}}/auth/login
+Content-Type: application/json
+
+{
+  "email": "althaftegar7@gmail.com",
+  "password": "GANTI_PASSWORD"
+}
+
+### Packages
+GET {{baseUrl}}/packages
+Accept: application/json
+
+### Profile
+GET {{baseUrl}}/profile
+Authorization: Bearer {{token}}
+Accept: application/json
+
+### Create order
+POST {{baseUrl}}/orders
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "package_id": 1,
+  "description": "Produk uji dari aplikasi Flutter",
+  "payment_method": "Transfer Bank"
+}
+
+### Orders
+GET {{baseUrl}}/orders
+Authorization: Bearer {{token}}
+Accept: application/json

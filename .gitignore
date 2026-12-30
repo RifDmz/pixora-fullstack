@@ -1,0 +1,9 @@
+
+# Portfolio Sanitized Ignores
+.env
+.env.*
+node_modules/
+build/
+.dart_tool/
+*.apk
+*.sqlite*

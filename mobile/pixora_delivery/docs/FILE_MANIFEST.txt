@@ -1,0 +1,141 @@
+./README.md
+./backend_web/about.php
+./backend_web/admin/dashboard.php
+./backend_web/admin/hash.php
+./backend_web/admin/konfir_bayar.php
+./backend_web/admin/paket.php
+./backend_web/admin/pesanan.php
+./backend_web/admin/proses_edit_paket.php
+./backend_web/admin/proses_hapus_paket.php
+./backend_web/admin/proses_tambah_paket.php
+./backend_web/admin/proses_update.php
+./backend_web/admin/setting.php
+./backend_web/admin/sidebar.php
+./backend_web/admin/style_admin.css
+./backend_web/admin/update_profil_admin.php
+./backend_web/admin/update_progres_cepat.php
+./backend_web/admin/update_setting.php
+./backend_web/admin/update_status.php
+./backend_web/api/.htaccess
+./backend_web/api/README.md
+./backend_web/api/config.php
+./backend_web/api/index.php
+./backend_web/api/lib/auth.php
+./backend_web/api/lib/database.php
+./backend_web/api/lib/request.php
+./backend_web/api/lib/response.php
+./backend_web/blog.php
+./backend_web/detail_pesanan.php
+./backend_web/hubungi.php
+./backend_web/image/Background+Border+Shadow (1).png
+./backend_web/image/Background+Border+Shadow (10).png
+./backend_web/image/Background+Border+Shadow (11).png
+./backend_web/image/Background+Border+Shadow (12).png
+./backend_web/image/Background+Border+Shadow (13).png
+./backend_web/image/Background+Border+Shadow (14).png
+./backend_web/image/Background+Border+Shadow (2).png
+./backend_web/image/Background+Border+Shadow (3).png
+./backend_web/image/Background+Border+Shadow (4).png
+./backend_web/image/Background+Border+Shadow (5).png
+./backend_web/image/Background+Border+Shadow (6).png
+./backend_web/image/Background+Border+Shadow (7).png
+./backend_web/image/Background+Border+Shadow (8).png
+./backend_web/image/Background+Border+Shadow (9).png
+./backend_web/image/Background+Border+Shadow+OverlayBlur.png
+./backend_web/image/Background+Border+Shadow.png
+./backend_web/image/Container (1).png
+./backend_web/image/Container (12).png
+./backend_web/image/Container (13).png
+./backend_web/image/Container (14).png
+./backend_web/image/Container (15).png
+./backend_web/image/Container (16).png
+./backend_web/image/Container (17).png
+./backend_web/image/Container (18).png
+./backend_web/image/Container (19).png
+./backend_web/image/Container (2).png
+./backend_web/image/Container (20).png
+./backend_web/image/Container (3).png
+./backend_web/image/Container (4).png
+./backend_web/image/Container.png
+./backend_web/image/Overlay+Border.png
+./backend_web/index.php
+./backend_web/invoice.php
+./backend_web/koneksi.php
+./backend_web/login.html
+./backend_web/logout.php
+./backend_web/my_orders.php
+./backend_web/navbar.php
+./backend_web/pixora_db.sql
+./backend_web/profile.php
+./backend_web/project.php
+./backend_web/proses_checkout.php
+./backend_web/proses_login.php
+./backend_web/proses_pesan.php
+./backend_web/register.html
+./backend_web/register.php
+./backend_web/script.js
+./backend_web/style.css
+./backend_web/style2.css
+./backend_web/update_profile.php
+./docs/01_AUDIT_WEBSITE_DATABASE.md
+./docs/02_MAPPING_WEB_TO_FLUTTER.md
+./docs/03_API_CONTRACT.md
+./docs/04_SETUP_RUNBOOK.md
+./docs/FILE_MANIFEST.txt
+./docs/api_test.http
+./mobile_app/.gitignore
+./mobile_app/README.md
+./mobile_app/assets/images/blog_01.png
+./mobile_app/assets/images/blog_02.png
+./mobile_app/assets/images/blog_03.png
+./mobile_app/assets/images/blog_04.png
+./mobile_app/assets/images/blog_05.png
+./mobile_app/assets/images/blog_06.png
+./mobile_app/assets/images/blog_07.png
+./mobile_app/assets/images/blog_08.png
+./mobile_app/assets/images/logo.png
+./mobile_app/assets/images/portfolio_01.png
+./mobile_app/assets/images/portfolio_02.png
+./mobile_app/assets/images/portfolio_03.png
+./mobile_app/assets/images/portfolio_04.png
+./mobile_app/assets/images/portfolio_05.png
+./mobile_app/assets/images/portfolio_06.png
+./mobile_app/assets/images/portfolio_07.png
+./mobile_app/assets/images/portfolio_08.png
+./mobile_app/assets/images/portfolio_09.png
+./mobile_app/assets/images/portfolio_10.png
+./mobile_app/assets/images/portfolio_11.png
+./mobile_app/assets/images/portfolio_12.png
+./mobile_app/assets/images/portfolio_13.png
+./mobile_app/assets/images/portfolio_14.png
+./mobile_app/assets/images/portfolio_15.png
+./mobile_app/assets/images/promo.png
+./mobile_app/lib/core/api_client.dart
+./mobile_app/lib/core/app_session.dart
+./mobile_app/lib/core/app_theme.dart
+./mobile_app/lib/core/formatters.dart
+./mobile_app/lib/core/token_storage.dart
+./mobile_app/lib/main.dart
+./mobile_app/lib/models/app_user.dart
+./mobile_app/lib/models/invoice_data.dart
+./mobile_app/lib/models/studio_order.dart
+./mobile_app/lib/models/studio_package.dart
+./mobile_app/lib/screens/about_screen.dart
+./mobile_app/lib/screens/blog_screen.dart
+./mobile_app/lib/screens/booking_screen.dart
+./mobile_app/lib/screens/home_screen.dart
+./mobile_app/lib/screens/invoice_screen.dart
+./mobile_app/lib/screens/login_screen.dart
+./mobile_app/lib/screens/main_shell.dart
+./mobile_app/lib/screens/order_detail_screen.dart
+./mobile_app/lib/screens/orders_screen.dart
+./mobile_app/lib/screens/portfolio_screen.dart
+./mobile_app/lib/screens/profile_screen.dart
+./mobile_app/lib/screens/register_screen.dart
+./mobile_app/lib/screens/splash_screen.dart
+./mobile_app/lib/services/pixora_repository.dart
+./mobile_app/lib/widgets/app_logo.dart
+./mobile_app/lib/widgets/primary_button.dart
+./mobile_app/pubspec.yaml
+./mobile_app/setup_flutter_project.bat
+./mobile_app/setup_flutter_project.sh
